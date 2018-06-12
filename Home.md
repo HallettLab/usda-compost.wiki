@@ -9,6 +9,6 @@ yyyy-mm-dd_brief-description
 
 * Please make note of what was done, who did it, and how long it took
 
-## Contributors to date
+## Contributors 
 Lauren M Hallett, Andrew J Langstaff
 
