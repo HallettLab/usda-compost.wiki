@@ -1,4 +1,5 @@
-**Ashley video conference with Dustin and Nikolai regarding project setup. **
+****Ashley video conference with Dustin and Nikolai regarding project setup on 20 September 2018. ****
+Notes from the meeting regarding setup of the USDA compost project:
 1. Map
 - first thing they will need is a map so they know where to put the shelters/dig holes. They would like to start soon. 
 
