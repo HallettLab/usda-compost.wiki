@@ -1,0 +1,1 @@
+Ashley Shaw drove from Eugene to SFREC. Total drive time was 9.5 hours. Slower travel due to huge water tanks. Tanks traveled ok in the truck. Smoky at SFREC. 
