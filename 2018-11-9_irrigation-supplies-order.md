@@ -1,0 +1,3 @@
+Ashley Shaw ordered the gas-powered Honda WB20X water pump from Amazon. To be delivered on Thursday, November 15.
+
+Ashley Shaw requested that Arlene order the irrigation supplies from Home Depot (PVC, tubing, fittings) so she could pick it up in store next week when she is in the field. This order was placed on Monday (2018-11-12) and Ashley picked it up from the Home Depot in Yuba City on Tuesday (2018-11-13).
