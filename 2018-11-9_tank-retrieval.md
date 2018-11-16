@@ -2,3 +2,5 @@ On November 9, 2018 Ashley Shaw went to the HOPS site near Eugene (Willow Creek)
 
 Once the tanks were empty we cut the PVC to free the tanks from the irrigation setup. We dug out the tanks (they were ~1.5' in the soil and used cargo straps to pull them out. We loaded them into the F250 rented from motor pool and both tanks fit. We used ratchet straps to secure the tanks in the truck bed. Aaron repaired the fence and we put all of the equipment (shovels, hoses) back underneath the shelter.
 
+We estimated this work would take 1 to 2h and it ended up taking 4h. 
+
