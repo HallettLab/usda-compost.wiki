@@ -1,4 +1,4 @@
-Ashley and Lauren met with Nikolai and Dustin via video conference to discuss building endwalls for the rainout shelters, fencing the plots, and irrigation options for the wet plots.
+Ashley and Lauren met with Nikolai and Dustin via video conference to discuss building endwalls for the rainout shelters, fencing the plots, and irrigation options for the wet plots. 1 hour for call and discussion afterwards. Notes from the meeting:
 
 1) Endwalls for the shelters
 -Nikolai proposed plastic endwalls for the shelter to prevent blowing rain from entering from the ends of shelters
