@@ -1,1 +1,0 @@
-Ashley Shaw met up with Holly Stover and Brian (Silver Lab) at SFREC Headquarters prior to fieldwork. Compost application was started, irrigation supplies were picked up from home depot in the morning 
