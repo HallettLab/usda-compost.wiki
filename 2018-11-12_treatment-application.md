@@ -22,6 +22,6 @@ _Air was less clear this morning, very smoky in the afternoon._
 * AS replaced batteries in decagon loggers. Several loggers do not light up when buttons are pressed. AS called to update LH on fieldwork progress. LH helped AS find the correct connection cable for the loggers in the Suding supply cabinet in the lab. We will store the cable back in this location.
 * AS tested the connection cable on 2 loggers - worked! 
  
-**2018-11-15 (compost application 3 & 4):**
+**2018-11-15 (compost application 3 & 4):**  
 _Air quality very low, smoke bad all day._
 
