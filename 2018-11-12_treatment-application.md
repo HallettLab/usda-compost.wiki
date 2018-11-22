@@ -1,4 +1,4 @@
-Ashley Shaw drove from Eugene to SFREC on 2018-11-12 and returned on 2018-11-XX. Compost & fertilizer application were accomplished, moisture sensors were installed, and irrigation setup was started and a final design was agreed upon with Dustin and Martin. Total work hours:
+Ashley Shaw drove from Eugene to SFREC on 2018-11-12 and returned on 2018-11-20. Compost & fertilizer application were accomplished, moisture sensors were installed, and irrigation setup was started with a final design was agreed upon with Dustin and Martin. Total work hours: 100 hours for 1 person.
 
 # **2018-11-12 (Drive):**  
 Total drive time was 9.5 hours. Slow travel due to huge water tanks. Tanks traveled ok in the truck. Smoky at SFREC. 
