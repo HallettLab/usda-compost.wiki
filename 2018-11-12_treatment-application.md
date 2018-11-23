@@ -46,7 +46,7 @@ Total drive time was 9.5 hours. Slow travel due to large water tanks in bed of t
 
 * **Data logger launch** AS connected loggers to her computer 1 at a time, launching data collection. First, all data was downloaded from the logger. Next, old data was erased and loggers were renamed by block and logger number (e.g. B1L1 = Block 1, Logger 1) and a key was created for each logger's ports to identify the location of each moisture sensor. Then, the scanning function was used to test functionality of sensors/loggers. All loggers were launched successfully except B3L1. This logger could not connect to its sensors. AS had repaired one of the previously non-functioning loggers by cleaning off battery corrosion. This repaired logger replaced B3L1, and successfully connected to sensors.
 
-* **Clean-up** AS collected all remaining tools/supplies in the field/truck and returned supplies to their appropriate locations in the barn, storage shed, and lab.
+* **Clean-up** AS collected all remaining tools/supplies in the field/truck and returned supplies to their appropriate locations in the barn, storage shed, and lab. There are 3 Decagon loggers that do not work, which were also put back in the storage shed along with extra sensors (in a tupperware marked "Decagon soil moisture sensors").
 
 
 
