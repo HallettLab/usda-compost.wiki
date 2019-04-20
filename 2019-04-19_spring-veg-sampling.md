@@ -1,4 +1,4 @@
-# ***18 April 2019***
+# **18 April 2019**
 Ashley Shaw (AS) arrived at SFREC the evening of Wednesday, 17 April 2019. In the morning of 18 April, AS gathered and organized supplies from the lab and storage shed before heading to the experiment site. (work time - 1hr)
 
 _Soil moisture data_- AS Downloaded all soil moisture data from the decagon loggers to the Hallett lab Surface Pro tablet and checked on all probes and wires.  (work time - 2hr)
