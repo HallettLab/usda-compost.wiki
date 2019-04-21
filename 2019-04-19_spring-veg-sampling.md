@@ -10,4 +10,11 @@ Ashley Shaw (AS) arrived at SFREC the evening of Wednesday, 17 April 2019. In th
 # **19 April 2019**
 **_Cover data_** CW trained AS on plant composition data collection and we worked together on 2 plots to ensure consistency in data collection and plant identification. This training and practice took 2.5 hours. CW and AS collected species % cover data for Blocks 1 and 2. CW collected data on Block 1, AS collected data on Block 2. Plants were identified to species within the 1m quadrat and % cover was estimated using a meter stick. We conferred anytime a new species was encountered to keep consistency in plant ID. Any unknowns were photographed and collected from outside the quadrat (if possible) to take back to the dorms to key out and identify. Because of the time required to find the quadrats during phenology data collection, we agreed to mark the uphill (lefthand side) corner with flags during composition data collection to help find the quadrats again in May. Blocks 1 & 2 have a large diversity of forbs. (work time - 9h)
 
+# **20 April 2019**
+**_Cover data_** CW and AS continued with plant composition data collection on the uphill blocks. CW measured cover on Block 3 and AS measured cover on Block 4. Blocks 3 & 4 appeared to have lower diversity and more grass cover than the downhill plots (Blocks 1 & 2). 
+* We also marked the uphill (lefthand corner) with flags because these plots were difficult to find due to high biomass. For plot 4ND, the stake chaser marked corners are reversed compared to the rest of the plots - the righthand side was uphill and lefthand side was downhill (when standing facing uphill) - in this case, both corners were flagged. 
+* When measuring litter, we only considered last year's litter (or older), we did not consider this year's plant biomass that had already dried & browned as litter. This plant material was identified because it was still attached to the base of the plant.  
+
+**_Trait plasticity_** Lauren Hallett (LH) arrived on Saturday afternoon. 
+
 
