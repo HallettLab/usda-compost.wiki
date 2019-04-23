@@ -23,5 +23,16 @@ Ashley Shaw (AS) arrived at SFREC the evening of Wednesday, 17 April 2019. In th
 * Leafs were collected by cutting the top-most, green, mature leaf at the base of the leaf. For forbs, a little bit of petiole was left, to be removed later in the lab. For grasses, a whole blade was collected, cutting just below the ligule. No damaged or brown leafs were collected.
 * Five leaves were collected within each plot, wrapped together in a damp paper towel, and placed into a pre-labeled ziplock bag. We breathed into the bag to provide CO2 for respiration before zipping the bag shut. The closed bags were stored in a cooler with ice packs and were transferred to the refrigerator in the lab within 1 hour for overnight storage. (work time - 3h)
 
+# **21 April 2019**
+**_Leaf trait measurement_** lab scanning 
+**_Porometer setup_** Grass was too wet from rain Saturday night for porometer readings on Sunday.
+**_Leaf collection for trait plasticity_** 
 
+# **22 April 2019**
+**_Leaf trait measurement_** lab weighing and scanning
+**_Porometer measurements Block 4** 
+**_Leaf collection for trait plasticity_**
 
+# **23 April 2019**
+**_Leaf collection for trait plasticity_**
+**_Porometer measurements Block 3**
