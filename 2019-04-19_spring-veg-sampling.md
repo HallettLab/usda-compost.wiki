@@ -20,7 +20,7 @@ Ashley Shaw (AS) arrived at SFREC the evening of Wednesday, 17 April 2019. In th
 **_Plot mapping_** Lauren Hallett (LH) arrived on Saturday afternoon. We decided to map the location of the vegetation quadrat and Silver lab PVC gas collar within each plot by marking their relative locations on pre-printed experiment maps. The goal was to have the maps to better plan our ANPP and trait sampling. AS mapped Block 4, CW mapped block 3. LH mapped Block 2, and all 3 mapped Block 1. (work time - 1h) 
 
 **_Leaf collection for trait plasticity_** We decided to collect traits (SLA, LDMC, and height) from focal species. We decided to choose 3 focal species from the uphill blocks (e.g. Blocks 3 & 4; grass dominated) and 3 focal species across the downhill blocks (e.g. Blocks 1 & 2) since the uphill vs. downhill blocks were very different in their biodiversity. The 3 focal species for Blocks 3 & 4 were: _Avena barbata_, _Trifolium hirtum_, and _Geranium molle_. On 20 April 2019, LH collected TRIHI, CW collected GEMO, and AS collected AVBA leaves from Blocks 3 & 4. 
-* Leafs were collected by cutting the top-most, green, mature leaf at the base of the leaf. For forbs, a little bit of petiole was left, to be removed later in the lab. For grasses, a whole blade was collected, cutting just below the ligule. No damaged or brown leafs were collected.
+* Leaves were collected by cutting the top-most, green, mature leaf at the base of the leaf. For forbs, a little bit of petiole was left, to be removed later in the lab. For grasses, a whole blade was collected, cutting just below the ligule. No damaged or brown leafs were collected.
 * Five leaves were collected within each plot, wrapped together in a damp paper towel, and placed into a pre-labeled ziplock bag. We breathed into the bag to provide CO2 for respiration before zipping the bag shut. The closed bags were stored in a cooler with ice packs and were transferred to the refrigerator in the lab within 1 hour for overnight storage. (work time - 3h)
 
 # **21 April 2019**
@@ -31,18 +31,28 @@ Ashley Shaw (AS) arrived at SFREC the evening of Wednesday, 17 April 2019. In th
 # **22 April 2019**
 **_Leaf trait measurement_** lab weighing and scanning
 **_Porometer measurements Block 4** 
-**_Leaf collection for trait plasticity_**
+**_Leaf collection for trait plasticity_** collect ERBO and HOMU in blocks 4 and 3F and 3N (approx 1830-2000, ran out of light to clip 3C)
 
 # **23 April 2019**
-**_Leaf collection for trait plasticity_**
-**_Porometer measurements Block 3**
+**_Leaf collection for trait plasticity_** collect ERBO and HOMU in 3C, AVBA blocks 1 and 2
+**_Porometer measurements Block 3_** Also took porometer readings for select AV and ERO individuals every 3 hours throughout the day to assess stomatal conductance sensitivities by treatment, species, with warming and changing light levels.
+**_Leaf trait measurement_** lab weighing and scanning
 
 # **24 April 2019**
-**_Leaf collection for trait plasticity_**
-**_Porometer measurements Block 2**
-**_Clip ANPP biomass**
+**_Porometer measurements Block 2_**
+**_Collect soil diversity cores_**
+**_Clip ANPP biomass_** (time required: takes one person full field day to collect all) 
+
+AS and CW discussed clipping ANPP in same location for all subplots vs. clipping to target forb species. We decided to clip April ANPP to target forb species present in the composition plot. The criteria defined were:
+- Exclude area within 1m of the subplot edges
+- Select undisturbed areas within subplot only (e.g. no signs of trampling, soil cores, or other disturbance)
+- 25x25cm area clipped should contain forb relative abundance that roughly matches forb relative abundance in the composition plot (e.g. not 100% Trifolium if the composition plot is only 20% Trifolium). 
+CW clipped all samples except for 1FW, 2Cw, 1CW (AS clipped) and sought samples that matched relative abundance of forbs in composition plot *and* captured as many forb species in the composition plot as possible (usually 3-4 species captured). Blocks 3 and 4 clipped + 1FD in morning (approx 8am to 12:45pm), samples stored in fridge immediately after. Blocks 1 and 2 clipped after lunch (approx 1400-1730), samples stored in fridge immediately after.
+*Note*: Dustin turned sprinklers on around 12:45. W treatment biomass samples from Block 1 and 2 should be prioritized for sorting in Eugene because those samples were clipped wet (may mold faster). 
+
+**_Leaf trait measurement_** finish lab weighing and scanning (approx 2030-2230)
 
 # **25 April 2019**
-**_Leaf collection for trait plasticity_**
-**_Porometer measurements Block 1**
-**_Phenology #2**
+**_Porometer measurements Block 1_** Measured from 8am to 11am.
+**_Phenology #2_** (time required for one person = 2.5hrs)
+**_Wrap up_** scan leaf traits and phenology #1 datasheets, download porometer data to Hallet Lab tablet, return equipment to lab and shed
