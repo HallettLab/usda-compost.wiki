@@ -36,3 +36,13 @@ Ashley Shaw (AS) arrived at SFREC the evening of Wednesday, 17 April 2019. In th
 # **23 April 2019**
 **_Leaf collection for trait plasticity_**
 **_Porometer measurements Block 3**
+
+# **24 April 2019**
+**_Leaf collection for trait plasticity_**
+**_Porometer measurements Block 2**
+**_Clip ANPP biomass**
+
+# **25 April 2019**
+**_Leaf collection for trait plasticity_**
+**_Porometer measurements Block 1**
+**_Phenology #2**
