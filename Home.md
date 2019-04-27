@@ -10,5 +10,5 @@ yyyy-mm-dd_brief-description
 * Please make note of what was done, who did it, and how long it took
 
 ## Contributors 
-Lauren M Hallett, Andrew J Langstaff, Ashley Shaw
+Lauren M Hallett, Andrew J Langstaff, Ashley Shaw, Caitlin T White
 
