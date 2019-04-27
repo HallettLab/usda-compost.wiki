@@ -51,8 +51,10 @@ AS and CW discussed clipping ANPP in same location for all subplots vs. clipping
 - Exclude area within approx. 0.75m (Kraft paper roll length) of subplot edges
 - Select undisturbed areas within subplot only (e.g. no signs of trampling, soil cores, or other disturbance)
 - 25x25cm area clipped should contain forb relative abundance that roughly matches forb relative abundance in the composition plot (e.g. not 100% Trifolium if the composition plot is only 20% Trifolium). 
+
 CW clipped all samples except for 1FW, 2Cw, 1CW (AS clipped) and sought samples that matched relative abundance of forbs in composition plot *and* captured as many forb species in the composition plot as possible (usually 3-4 species captured). Blocks 3 and 4 clipped + 1FD in morning (approx 8am to 12:45pm), samples stored in fridge immediately after. Blocks 1 and 2 clipped after lunch (approx 1400-1730), samples stored in fridge immediately after.
-*Note*: Dustin turned sprinklers on around 12:45. W treatment biomass samples from Block 1 and 2 should be prioritized for sorting in Eugene because those samples were clipped wet (may mold faster). 
+
+**Note**: Dustin turned sprinklers on around 12:45. W treatment biomass samples from Block 1 and 2 should be prioritized for sorting in Eugene because those samples were clipped wet (may mold faster). 
 
 **_Leaf trait measurement_** finish lab weighing and scanning (approx 2030-2230)
 
