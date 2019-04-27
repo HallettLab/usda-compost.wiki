@@ -30,21 +30,25 @@ Ashley Shaw (AS) arrived at SFREC the evening of Wednesday, 17 April 2019. In th
 
 # **22 April 2019**
 **_Leaf trait measurement_** lab weighing and scanning
-**_Porometer measurements Block 4** 
-**_Leaf collection for trait plasticity_** collect ERBO and HOMU in blocks 4 and 3F and 3N (approx 1830-2000, ran out of light to clip 3C)
+
+**_Porometer measurements Block 4_** 
+
+**_Leaf collection for trait plasticity_** Collect ERBO and HOMU in blocks 4 and 3F and 3N (approx 1830-2000, ran out of light to clip 3C).
 
 # **23 April 2019**
-**_Leaf collection for trait plasticity_** collect ERBO and HOMU in 3C, AVBA blocks 1 and 2
+**_Leaf collection for trait plasticity_** Collect ERBO and HOMU in 3C, AVBA blocks 1 and 2.
 **_Porometer measurements Block 3_** Also took porometer readings for select AV and ERO individuals every 3 hours throughout the day to assess stomatal conductance sensitivities by treatment, species, with warming and changing light levels.
 **_Leaf trait measurement_** lab weighing and scanning
 
 # **24 April 2019**
 **_Porometer measurements Block 2_**
+
 **_Collect soil diversity cores_**
+
 **_Clip ANPP biomass_** (time required: takes one person full field day to collect all) 
 
 AS and CW discussed clipping ANPP in same location for all subplots vs. clipping to target forb species. We decided to clip April ANPP to target forb species present in the composition plot. The criteria defined were:
-- Exclude area within 1m of the subplot edges
+- Exclude area within approx. 0.75m (Kraft paper roll length) of subplot edges
 - Select undisturbed areas within subplot only (e.g. no signs of trampling, soil cores, or other disturbance)
 - 25x25cm area clipped should contain forb relative abundance that roughly matches forb relative abundance in the composition plot (e.g. not 100% Trifolium if the composition plot is only 20% Trifolium). 
 CW clipped all samples except for 1FW, 2Cw, 1CW (AS clipped) and sought samples that matched relative abundance of forbs in composition plot *and* captured as many forb species in the composition plot as possible (usually 3-4 species captured). Blocks 3 and 4 clipped + 1FD in morning (approx 8am to 12:45pm), samples stored in fridge immediately after. Blocks 1 and 2 clipped after lunch (approx 1400-1730), samples stored in fridge immediately after.
@@ -53,6 +57,6 @@ CW clipped all samples except for 1FW, 2Cw, 1CW (AS clipped) and sought samples 
 **_Leaf trait measurement_** finish lab weighing and scanning (approx 2030-2230)
 
 # **25 April 2019**
-**_Porometer measurements Block 1_** Measured from 8am to 11am.
+**_Porometer measurements Block 1_** measured from 8am to 11am
 **_Phenology #2_** (time required for one person = 2.5hrs)
 **_Wrap up_** scan leaf traits and phenology #1 datasheets, download porometer data to Hallet Lab tablet, return equipment to lab and shed
