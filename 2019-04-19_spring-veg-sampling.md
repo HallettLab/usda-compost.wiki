@@ -24,7 +24,8 @@ Ashley Shaw (AS) arrived at SFREC the evening of Wednesday, 17 April 2019. In th
 * Five leaves were collected within each plot, wrapped together in a damp paper towel, and placed into a pre-labeled ziplock bag. We breathed into the bag to provide CO2 for respiration before zipping the bag shut. The closed bags were stored in a cooler with ice packs and were transferred to the refrigerator in the lab within 1 hour for overnight storage. (work time - 3h)
 
 # **21 April 2019**
-**_Leaf trait measurement_** lab scanning 
+**_Leaf trait measurement_** In the morning we started in the lab, set up the scanner connected to the tablet and began weighing fresh leaves and scanning. AS weighed while LH scanned leaves and placed them into coin envelopes after scanning. A small piece of scotch tape was used to hold each leaf in place on white computer paper for scanning. All 5 replicates collected in each plot were scanned at one time, numbered 1-5 on the white paper. The coin envelope with the sample  
+ 
 **_Porometer setup_** Grass was too wet from rain Saturday night for porometer readings on Sunday.
 **_Leaf collection for trait plasticity_** 
 
