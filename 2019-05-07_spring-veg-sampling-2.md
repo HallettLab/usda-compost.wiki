@@ -6,3 +6,8 @@
 **Light meter readings** AS used the ceptometer to measure PAR and estimate leaf area index in all subplots. 4 replicates were measured in each subplot. The light measure was gently slid under the leaf canopy, oriented with the logger downhill (N) and the light meter uphill (S) prior to each measurement. Each measurement was approximately 0.5m apart and all measurements were parallel. (1.5h) 
 
 **Community composition** Caitlin White (CW) and AS estimated cover for community composition for Blocks 3 & 4. For consistency, AS estimated cover on Block 4 as in the April sampling and CW estimated cover for Block 3. Many plots were brown and small forbs were difficult to find. 
+
+# 08 May 2019
+**Community composition**
+**ANPP**
+**BNPP**
