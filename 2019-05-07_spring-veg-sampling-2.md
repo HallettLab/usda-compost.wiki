@@ -5,9 +5,12 @@
 
 **Light meter readings** AS used the ceptometer to measure PAR and estimate leaf area index in all subplots. 4 replicates were measured in each subplot. The light measure was gently slid under the leaf canopy, oriented with the logger downhill (N) and the light meter uphill (S) prior to each measurement. Each measurement was approximately 0.5m apart and all measurements were parallel. (1.5h) 
 
-**Community composition** Caitlin White (CW) and AS estimated cover for community composition for Blocks 3 & 4. For consistency, AS estimated cover on Block 4 as in the April sampling and CW estimated cover for Block 3. Many plots were brown and small forbs were difficult to find. 
+**Community composition** Caitlin White (CW) and AS estimated cover for community composition for Blocks 3 & 4 within the 1m2 vegetation quadrat. For consistency, AS estimated cover on Block 4 as in the April sampling and CW estimated cover for Block 3. Many plots were brown and small forbs were difficult to find. (2.5h)
 
 # 08 May 2019
-**Community composition**
-**ANPP**
-**BNPP**
+**ANPP** CW clipped biomass (25 x 25 cm area) on Block 4 & 3 (AS helped complete Block 3). Biomass was generally clipped uphill from the vegetation quadrat, targeting grasses. Clipped vegetation was wrapped in kraft paper, taped closed, and labeled with the plot/subplot with a sharpie. Biomass samples were stored in the lab fridge. (4.5 hours)
+
+**BNPP** AS took soil cores to 30 cm on Block 4. Cores were taken within the ANPP clipped area. Initially, cores were taken to 30cm, slid out of the corer and cut every 10cm for: 0-10cm, 10-20cm, and 20-30cm depths. Each depth was stored in a separate ziploc bag. However, the soil was extremely hard and rocks were present. Rocks chipped the metal corer tip. After taking 5 cores, AS began hammering the corer 10cm at a time, removing the corer and soil, placing the soil into a bag, checking for rocks, and then taking the next depth. This method was slower, but resulted in less damage to the soil corer. 9 BNPP samples were completed (all of Block 4) and were stored in the lab freezer. (4 hours)
+
+**Community composition** AS and CW estimated cover for Blocks 2 and 1, respectively, within the 1m2 vegetation quadrat. On these lower elevation plots, many of the forbs and grasses that were small/immature in April had grown and matured. As a result, we found greater diversity during this sampling compared to May. We completed the fertilization and no amendment plots for blocks 1 & 2 and will complete the compost plots tomorrow. (3.5 h)
+
