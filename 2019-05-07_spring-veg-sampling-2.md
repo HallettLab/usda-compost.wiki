@@ -14,3 +14,20 @@
 
 **Community composition** AS and CW estimated cover for Blocks 2 and 1, respectively, within the 1m2 vegetation quadrat. On these lower elevation plots, many of the forbs and grasses that were small/immature in April had grown and matured. As a result, we found greater diversity during this sampling compared to May. We completed the fertilization and no amendment plots for blocks 1 & 2 and will complete the compost plots tomorrow. (3.5 h)
 
+# 09 May 2019
+**BNPP** cores for Block 3 (AS - 4.5 h)
+
+**Community composition** AS and CW completed Block 1 & 2 compost plots (2 h)
+
+**ANPP** Block 1 ANPP clipped by CW (2.5h)
+
+**Seed collection** CW collected HOMU seeds near the plots 
+AS and CW collected ERBO at the campbell (estimated 700 seeds in 1.5h)
+
+# 10 May 2019
+**BNPP** cores for Block 1 (AS - 4.5 h)
+
+**ANPP** Block 2 ANPP clipped by CW (2.5 h)
+
+**Seed collection** CW collected HOMU seeds, taking whole seed head, estimated 28,000 seeds collected (2h) 
+AS and CW collected ERBO seeds on Scott road and Porter road, in ditches along roadside, estimated 6800 seeds collected (2.5h)
