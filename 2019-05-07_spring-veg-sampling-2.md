@@ -31,3 +31,10 @@ AS and CW collected ERBO at the campbell (estimated 700 seeds in 1.5h)
 
 **Seed collection** CW collected HOMU seeds, taking whole seed head, estimated 28,000 seeds collected (2h) 
 AS and CW collected ERBO seeds on Scott road and Porter road, in ditches along roadside, estimated 6800 seeds collected (2.5h)
+
+# 11 May 2019
+**BNPP** AS took cores for Block 2 (5 hours)
+
+**Seed collection** 
+* CW collected ERBO seeds along the road outside of the experimental plots. Estimated 6000 seeds (5 hours)
+* AS and CW drove to the Scott and near Jeremy's shelters to look for AVBA. AVBA in the Scott were too early (green). Found AVBA along the road by Jeremy's plots that had dropped some, but not all seeds. AS and CW collected here using a pie tin held under plants while running hand up stem. Estimated 4000 seeds collected. (~2h looking for AVBA; ~1h collecting)
