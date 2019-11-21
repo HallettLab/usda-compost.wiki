@@ -1,0 +1,1 @@
+Holly reapplied the inorganic fertilizer at the same rate as the first year (roughly equivalent to the amount of available N that had mineralized in the compost - 1.8 g/m2 calcium nitrate and 0.1 g/m2 ammonium sulphate. 
