@@ -3,40 +3,61 @@
 **Travel to SFREC:** Caitlin White (CTW) departs San Jose 1000, arrives to SFREC 1400 (traffic and stop for groceries). Check in with Megan and Chris, drop off things to dorm, eat lunch, grab sampling supplies from lab and shed, and in field 1530-1700 getting sense of competition experiment, variability in how germinates present, state of plants and shelters in experiment generally. No data collected today.
 
 # 03 Jan 2020
-**Phytometer recruitment:** 0800-1730. Start on 2FW working up and down nutrient treatment rows back towards 1FXC for the day. Took picture of each 2x1m competition/native diversity plot as surveyed (photos always taken facing uphill). Dustin stopped by late morning to talk about irrigating W plots after lunch. After finishing row 2F, CTW moved to surveying phytometers on all block 2 and block 1 W plots before sprinklers turned on (got to everyone except 1FW before sprinklers came on around 1pm). Moved back to 2NXC after sprinklers came on, then 2ND, 2C row, etc. First plot took an hour, 2nd 45min, then got down to about 30-35min per plot.
+**Phytometer recruitment:** 0800-1730. Start on 2FW working up and down nutrient treatment rows back towards 1FXC for the day. Took picture of each 2x1m competition/native diversity plot as surveyed (photos always taken facing uphill). Dustin stopped by late morning to talk about irrigating W plots after lunch. After finishing row 2F, CTW moved to surveying phytometers on all block 2 W and block 1 W plots before sprinklers turned on (got to everyone except 1FW before sprinklers came on around 1pm). Moved back to 2NXC after sprinklers came on, then 2ND, 2C row, etc. First plot took an hour, 2nd 45min, then got down to about 30-35min per plot once developed a search image for seedlings.
 
 Finished all phytometer subplots on blocks 2 and 1 except 1FXC subplots 2-4. Lost light around 1720 (using headlamp -- plants too tiny to call correctly).
  
-Observations:
-Block 2 has lots of Trifolium germinates and neon-green moss, seeded graminoids are just coming up.
+*Observations:*
 
-
-*Note: Good daylight in winter for surveying available roughly 0800 to 1645.*
+* *Good daylight in winter for surveying available roughly 0800 to 1645.*
+* *Block 2 has lots of Trifolium germinates and neon-green moss, seeded graminoids are just coming up.*
+* *Seedlings that might get confused to someone learning because of their similarity in growth are LOMU vs. TACA, and HOMU vs. AVBA. Here are the tells I used for each pair:*
+   * *LOMU = Shiny, waxy look/feel; red/purple base. Straight leaves, typically 2-forked. In comparison to TACA, LOMU green appears more neon-green/brighter than TACA green.*
+   * *TACA = Browner/woody-ish base, but can also get red/purplish. Leaves start to curl/twist and not waxy or as thick as LOMU. Typically more slender than LOMU. Can be 2- or 3-forked. TACA also has ciliate margin (tiny hairs on leaf margin), LOMU hairless. When LOMU + TACA baby or stressed (or have everything they need, e.g. in compost wet) can be harder to differentiate.*
+   * *HOMU = Less hairy than AVBA (e.g. entire AVBA leaf may be pubescent and base very hairy, but HOMU hairs only on main vein, fewer hairs on stem base), leaves begin to consistently twist as seedlings develop. Typically, though, I could still see the floret awns sticking out from the ground where HOMU was emerging. HOMU tends to be a brighter green (but need to have AVBA present to see contrast if not familiar with difference).*
+   * *AVBA = Fuzzy leaves, fuzzy base (generally). Leaves not generally twisty. More blue-green compared to HOMU.*
 
 # 04 Jan 2020
-*Note: Rained roughly 0400 to 0800.*
+*Note: Rained roughly 0400 to 0800. Waited until 0900 to let plots dry out a bit before starting. No shelters were deployed.*
 
 **Phytometer recruitment:**
-0900-1700.
+0900-1700. Finished phytometer counts in 1FXC subplots 2-4. Got through all phytometers on block 4 and block 3 except for block 3 N row (will finish tomorrow). Spent more time today weeding plots in block 4 (especially compost rows in blocks 3 and 4), so phytometer counting took longer than yesterday. Will finish phytometers tomorrow then move on to background competitor density.
 
 **Check data logger batteries:**
-All loggers show Status/Okay green light flashing.
+Checked loggers as move between plots while counting phytometers. All loggers show Status/Okay green light flashing. Logger in between 2FD and 2FXC had cable out of socket for port 5. Texted picture to AS and LMH, and confirmed to re-connect cable to port 5.
+
+
+*Observations:*
+
+* *Compost rows in upper blocks are very weedy (AVBA, "prickle forb" [unk, took pics], "thistle babe" [unk, took pics], *lots* of GEMO, sometimes giant ERBO or ERMO). ERBO likes the drought non-compost plots for background (true background, unseeded) weeds.*
+* *Also fixed side shelter poly that were unhinged (bungee disconnected, re-attached when I could find bungee on the ground). 4CD is particularly bad, side poly unhinged and main shelter poly ripping off from shelter. Told Nikolai about it.*
+
 
 # 05 Jan 2020
 **Competitor density recruitment:**
-0830-1600.
-
+0830-1600. Finish phytometer counts on block 3 N row, and surveyed block 4 and block 2 competitor density. Fixed a few more side poly rain shelters that were unhinged. Looked at composition plots in block 4 to assess whether to collect phenology (LMH advised only if it appeared there was a difference by treatment). Finished in field a little early in order to enter data and write code to assess whether to reseed anything and how to allocate rest of time (e.g. weeding, phenology, native diversity surveys).
+ 
 **Data entry/code writing:**
-1900-2300.
+1900-2300. Entered all phytometer and competitor density data collected so far (learned I missed phytometer counts in 2 subplots on 4CW [think I was distracted weeding] so will get those tomorrow). Started scripts for compiling, cleaning, and prelim-plotting data for phytometers and competitors.
+
+*Observations:*
+
+* *Roadside CESO still in bloom and setting seed! Pappuses out now and seed still not dispersed. No wonder it grows and spreads so persistently!* 
 
 
 # 06 Jan 2020
 
 **Data/coding/check-in:**
-0815-0900.
+0815-0900. Code a few more figures for prelim-analyses and send to AS and LMH for feedback on how to allocate remaining time (except forgot to push entered data to Dropbox [doh!], did that in the afternoon).
 
 **Competitor density recruitment:**
-0900-1700.
+0900-1330; 1430-1700. Survey phytomteter recruitment on missing 2 subplots in 4CW then competitor density on block 3. Finish block 3 competitor density around 13:30. Talk to Nikolai and Scott (catch-up and chat about unhinged shelter polys) for 20min or so.
+
+**Check-in #2:**
+1350-1420: Return to lab to Facetime with LMH about work so far, prelim data analyses and how to allocate time (e.g. reseeding, phenology, other). Decisions made:
+* Reseed AVBA phytometers where it didn't come in well on lower blocks, except if species available in background (we didn't seed but is there) for phytometers then don't worry about reseeding (e.g. LOMU, ERBO, TRHI typically available in background if seeded phytometers didn't recruit). 
+* If time, try throwing roughly 4g per m^2 AVBA in places where it didn't come in well as background competitor.
+* Because litter not raked in fall from composition plots, do phenology and sample live veg and last year's dead (litter) heights.
 
 # 07 Jan 2020
 
