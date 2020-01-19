@@ -90,4 +90,5 @@ Checked loggers as move between plots while counting phytometers. All loggers sh
 
 
 # 10 Jan - 19 Jan 2020
-* CTW finishes entering and QAing Jan 2020 data, field notes, field photos and photo keys intermittently as time allows with school (CU spring semester started 13 Jan 2020). Push all code and field notes to this Github repo, entered data, photo key csvs, and scanned raw data sheets to USDA_Compost Dropbox, and photo JPGs to Google Drive USDA_Compost folder (housed within Phenology_20200107, CompetitionRecruitment_Jan2020, or OtherPhotos_Jan2020 subfolders, photo key specifies where files live). 
+**Data entry and code clean-up:**
+CTW finishes entering and QAing Jan 2020 data, field notes, field photos and photo keys intermittently as time allows with school (CU spring semester started 13 Jan 2020). Push all code and field notes to this Github repo, entered data, photo key csvs, and scanned raw data sheets to USDA_Compost Dropbox, and photo JPGs to Google Drive USDA_Compost folder (housed within Phenology_20200107, CompetitionRecruitment_Jan2020, or OtherPhotos_Jan2020 subfolders, photo key specifies where files live). 
