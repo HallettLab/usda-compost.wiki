@@ -11,10 +11,10 @@ June 2020 - ?
 ***
 
 ### Phenology
-* QA'd:
-* Compiled: 
+* QA'd: 2020-06-28
+* Compiled: 2020-06-29
 
-Noteworthy:
+*Noteworthy:* Found and corrected error in May 7 2019 data (added in QA check for sum to 100). Wrote compilation loop for spring 2020 phenology separate from spring 2019 data since data structure each year different. Anticipate spring 2021 will likely need to have its own loop (but can borrow code for that). Added in plot #s to main pheno dataset and winter 2020 pheno dataset.
 
 
 ### Composition
