@@ -30,6 +30,16 @@ June 2020 - ?
 
 *Noteworthy:* It looks like some of the loggers dates reset in Fall of 2019 (maybe when batteries changed?). Time of day still looks okay, but going to add in a column for corrected_timestamp that continues day where it left off the day prior before timestamp got weird. Also added in column that notes the filename in case anyone wants to open the raw data file to review. 
 
+*Specifics on loggers that are off*: 
+
+Three loggers have bad dates in the 24Apr20 download files...
+* **B2L2**: switched to 2000 dates after 2019-10-28 0:00:00 (runs 2000-01-02 2:00:00 to 2000-01-24 0:00:00), then 2001 after "2000-01-24" 0:00:00 timestamp--jumps to 2001-06-21 (runs 2001-06-21 2:00:00 to 2001-09-30 0:00:00 [end]). 
+ > Note: next download file for B2L2 (11Jun20) starts at 2020-04-24 10:00:00 (runs to 2020-06-11 6:00:00).
+* **B2L4**: switched to 2047 dates after 2019-10-27 22:00:00 (runs 2047-12-09 2:00:00 to 2047-12-31 22:00:00), then 2048 following the 2047 Dec 31 22:00:00 timestamp (runs 2048-01-01 0:00:00 to 2048-01-01 4:00:00), then 2000 after 2048-01-01 4:00:00 timestamp (runs 2000-01-02 2:00:00 to 2000-06-05 0:00:00 [end]). 
+> Note: next download file for B2L4 (11Jun20) starts at 2020-04-24 10:00:00 (goes to 2020-06-11 6:00:00).
+* **B3L4**: switched to 2002 dates after 2019-10-07 14:00:00 (runs 2002-02-10 2:00:00 to 2002-08-09 6:00:00 [end]). 
+> Note: next download file for B3L4 (11Jun20) starts at 2020-04-24 10:00:00 (goes to 2020-06-11 4:00:00).
+
 ### ANPP
 
 
