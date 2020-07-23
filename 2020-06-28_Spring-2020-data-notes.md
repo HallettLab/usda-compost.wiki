@@ -26,9 +26,13 @@ June 2020 - ?
 ### Soil moisture
 
 * QA'd: 2020-07-01
-* Compiled:
+* Timestamps corrected: 2020-07-22
+* Compiled: (tbd.. likely 2020-07-24)
 
-*Noteworthy:* It looks like some of the loggers dates reset in Fall of 2019 (maybe when batteries changed?). Time of day still looks okay, but going to add in a column for corrected_timestamp that continues day where it left off the day prior before timestamp got weird. Also added in column that notes the filename in case anyone wants to open the raw data file to review. 
+*Noteworthy:* Some of the logger timestamps got off in Fall of 2019 (doesn't overlap with AS et al. visit for competition seeding.. not sure what might have influenced timestamps). Time of day (hour) unreliable, but 2hr intervals between data recording are reliable when time difference == 2 hrs. As of Spring 2020 data, master cleaned soil moisture dataset will include all 2hr timesteps (from very first recording of project to final recording), a "clean" sequence order, logger, port, and treatment info, water year info, vwc, the raw (uncorrected) timestamp value, the raw data sequence order, and qa_note column that explains any adjustments made. The Dropbox soil moisture data now includes a subfolder for QA figures (to show how raw data incomplete/off). Also wrote code that preps Browns Valley CIMIS ppt and temp data to pair with USDA Compost soil moisture dataset, in case we also want to check it against hourly or daily ppt at some point.
+
+Future data prep/treatment might include an infilling procedure for missing data (perhaps in a script different from compile and clean?). CIMIS data could also be helpful here.
+
 
 *Specifics on loggers that are off*: 
 
