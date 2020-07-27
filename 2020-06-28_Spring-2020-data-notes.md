@@ -6,6 +6,7 @@ June 2020 - ?
 * Field data and samples (phenology, composition, competition, ANPP) collected by NS and DF April-May 2020.
 * Main experiment and Competition ANPP ANPP processed in Eugene by AS, LMH, ...
 * Data entry QA'd remotely (scanned datasheets checked against entered data), and data compiled into ongoing cleaned datasets by CTW
+* Note: CTW started changing column name "fulltrt" [block][ppt_trt][nut_trt] to "plotid" and added new fulltrt column [nut_trt][ppt_trt].. not updated across all datasets.. something to do later. 
 
 
 ***
@@ -21,13 +22,14 @@ June 2020 - ?
 * QA'd: 2020-06-30
 * Compiled: 2020-07-01
 
-*Noteworthy:* Species list and cover dataset basic updates done. Still need to add in a few corrections for some of Nikolai's unknowns. Have not compared coarse composition or species comparison between years to assess data quality/reliability. 
+*Noteworthy:* Species list and cover dataset basic updates done. 
+* 2020/07/27: Added updates in entered data and spp list for Nikolai's unknowns based on info from his emails, unknowns pictures he sent AS during sampling, and comparing to 2019 data. For updates.. large geranium = San. bipinnatifida.. entered "Geranium" as G. molle... "dainty pink" as A. arvensis, "skinny" as S. arvensis, "tall banchy" as P. nothofulvus.. best guesses based on plot location and comparison with 2019 data. That said, Geraniaceae cover in 2020 for lower blocks is high compared to 2019.. and different filaree species cover not as abundant.. think NS would recognize filaree, but possible might have wrote "geranium" for E. circutarium? (e.g. GEMO wasn't in that plot in 2019).. More comparisons for data quality should probably be done.. and entered data adjusted as needed. 
 
 ### Soil moisture
 
 * QA'd: 2020-07-01
 * Timestamps corrected: 2020-07-22
-* Compiled: (tbd.. likely 2020-07-24)
+* Compiled: 2020-07-26
 
 *Noteworthy:* Some of the logger timestamps got off in Fall of 2019 (doesn't overlap with AS et al. visit for competition seeding.. not sure what might have influenced timestamps). Time of day (hour) unreliable, but 2hr intervals between data recording are reliable when time difference == 2 hrs. As of Spring 2020 data, master cleaned soil moisture dataset will include all 2hr timesteps (from very first recording of project to final recording), a "clean" sequence order, logger, port, and treatment info, water year info, vwc, the raw (uncorrected) timestamp value, the raw data sequence order, and qa_note column that explains any adjustments made. The Dropbox soil moisture data now includes a subfolder for QA figures (to show how raw data incomplete/off). Also wrote code that preps Browns Valley CIMIS ppt and temp data to pair with USDA Compost soil moisture dataset, in case we also want to check it against hourly or daily ppt at some point.
 
