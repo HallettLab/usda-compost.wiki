@@ -6,7 +6,7 @@ June 2020 - ?
 * Field data and samples (phenology, composition, competition, ANPP) collected by NS and DF April-May 2020.
 * Main experiment and Competition ANPP ANPP processed in Eugene by AS, LMH, ...
 * Data entry QA'd remotely (scanned datasheets checked against entered data), and data compiled into ongoing cleaned datasets by CTW
-* Note: CTW started changing column name "fulltrt" [block][ppt_trt][nut_trt] to "plotid" and added new fulltrt column [nut_trt][ppt_trt].. not updated across all datasets.. something to do later. 
+* Note: CTW started changing column name "fulltrt" [block][ppt_trt][nut_trt] to "plotid" and added new fulltrt column [nut_trt][ppt_trt].. think updated in all datasets that have a cleaning script as of 2020 Aug 28. 
 
 
 ***
