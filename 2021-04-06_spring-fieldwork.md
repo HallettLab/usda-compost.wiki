@@ -1,0 +1,6 @@
+**Phenology**
+On 6 April 2021, Ashley Shaw (AS) and Carmen Ebel (CE) took visual estimates of % green and % brown from all 36 plots. We started at blocks 1 and 2 and then moved to blocks 3 and 4. We took 2 photos per plot - 1 close up of the vegetation quadrat and 1 of the whole plot. We noted the image file names on the datasheet (time: 3 hours)
+
+**Composition**
+We began collecting cover data in block 4. Carmen and Ashley worked together on 5 plots to calibrate our % estimates and to learn species. Uphill plots have lots of vetch, Amsinkia, Hordeum murinum, Bromus hordeaceous, Bromus diandrus, and Avena barbata. The first practice quadrat that we did together (plot 34) had been overrun by gophers and was very dry. It was difficult to ID grasses as many were dry and had been munched by gophers. Plot 34 took us > 1 h. We completed plots 32-36 (total time: 3.5 hours)
+
