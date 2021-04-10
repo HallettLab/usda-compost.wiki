@@ -28,3 +28,6 @@ CE began work on species composition for the native plant study. Native plants (
 AS collected 4 soil cores using a bucket auger for the belowground study (usda postdoc fellowship). Bags were numbered plots 1-36 and subplots 1-4 (e.g. Plot 1-1 corresponds to plot 1, subplot 1). Subplot 1 is the control soil, subplot 2 is no-nematodes (nematicide applied in fall 2020), subplot 3 is no fungi (fungicide applied in fall 2020) and subplot 4 is both no nematodes and no fungi. Cores were collected from the center of the 0.5m2 subplots to 10cm deep, any large rocks were removed. AS completed block 1 today (time 4 h)
 
 *One of the vehicles was having a warning light about brake fluid, so we spent the afternoon in town getting it fixed 
+
+**Seed collection** AS collected _Cerastium glomeratum_ and _Erodium moschatum_ seeds for Lina's root trait study. (Time: 1 person, 1h)
+
