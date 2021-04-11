@@ -22,7 +22,7 @@ We completed blocks 3 and 4 and began block 2 before lunch. We worked separately
 9 April 2021
 
 **Native plant restoration study**
-CE began work on species composition for the native plant study. Native plants (Festuca microstachys, Bromus carinatus, Eschscholzia californica, Nemophila maculata, and Trifolium ciliolatum) were seeded in Fall 2019 and Fall 2020 in 0.5m2 non-herbicided (NH) or heribicided (H) subplots within all treatment plots in the compost experiment. We are collecting composition data in the same way as we do the veg. quads along with the native species to try to understand how natives respond when grown alone and in competition with the background community. Carmen completed plots 1-3 today (Time: 1 person, 4 hours)
+CE began work on species composition for the native plant study. Native plants (Festuca microstachys, Bromus carinatus, Eschscholzia californica, Nemophila maculata, and Trifolium ciliolatum) were seeded in Fall 2019 and Fall 2020 in 0.5m2 non-herbicided (NH) or heribicided (H) subplots within all treatment plots in the compost experiment. On the data sheets, plots are identified by their plot number (1-36) and their herbicide treatment (NH or H). We are collecting composition data in the same way as we do the veg. quads along with the native species to try to understand how natives respond when grown alone and in competition with the background community. Carmen completed plots 1-3 today (Time: 1 person, 4 hours)
 
 **Soil cores for Ashley's belowground project**
 AS collected soil cores using a bucket auger for the belowground study (usda postdoc fellowship). Four cores were collected per plot corresponding to 4 belowground treatments: control, no nematodes, no fungi, no nematodes/fungi. Bags were numbered for plots 1-36 and subplots 1-4 (e.g. Plot 1-1 corresponds to plot 1, subplot 1). Subplot 1 is the control soil, subplot 2 is no nematodes (nematicide applied in fall 2020), subplot 3 is no fungi (fungicide applied in fall 2020) and subplot 4 is both no nematodes and no fungi. Cores were collected from the center of the 0.5m2 subplots to 10cm deep, any large rocks were removed. AS completed block 1 today (time 4 h)
@@ -30,4 +30,12 @@ AS collected soil cores using a bucket auger for the belowground study (usda pos
 *One of the vehicles was having a warning light about brake fluid, so we spent the afternoon in town getting it fixed 
 
 **Seed collection** AS collected _Cerastium glomeratum_ and _Erodium moschatum_ seeds for Lina's root trait study. (Time: 1 person, 1h)
+
+10 April 20
+
+**Native plant restoration study**
+AS worked on the composition data for the native plant study. AS began at plot 4 and consulted with CE to ensure consistent species ID. Based on observations, it appears that NEMA favors wet plots and FEMI favors plots that were herbicided prior to planting. FEMI and NEMA are commonly found while ESCA and BRCA are more rare. We have not found TRCI in any plot. All ESCA are seedlings. NEMA is flowering in many plots, few seedlings in some plots in the understory. AS completed block 1 and part of block 2 before lunch. CE joined in the identifying for 1 hour before lunch and 3 hours after lunch. Block 2 completed + 3 plots from block 3 (time: 1 person, 4 hours + 2 people, 4.5 hours = 8.5 hours total). 
+
+**Soil cores for Ashley's belowground project**
+CE collected soil cores from block 2 (time: 1 person, 4 hours).
 
