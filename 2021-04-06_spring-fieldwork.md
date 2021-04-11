@@ -34,7 +34,7 @@ AS collected soil cores using a bucket auger for the belowground study (usda pos
 10 April 20
 
 **Native plant restoration study**
-AS worked on the composition data for the native plant study. AS began at plot 4 and consulted with CE to ensure consistent species ID. Based on observations, it appears that NEMA favors wet plots and FEMI favors plots that were herbicided prior to planting. FEMI and NEMA are commonly found while ESCA and BRCA are more rare. We have not found TRCI in any plot. All ESCA are seedlings. NEMA is flowering in many plots, few seedlings in some plots in the understory. AS completed block 1 and part of block 2 before lunch. CE joined in the identifying for 1 hour before lunch and 3 hours after lunch. Block 2 completed + 3 plots from block 3 (time: 1 person, 4 hours + 2 people, 4.5 hours = 8.5 hours total). 
+AS worked on the composition data for the native plant study. AS began at plot 4 and consulted with CE to ensure consistent species ID. Based on observations, it appears that NEMA favors wet plots and FEMI favors plots that were herbicided prior to planting. FEMI and NEMA are commonly found while ESCA and BRCA are more rare. We have not found TRCI in any plot. All ESCA are seedlings. NEMA is flowering in many plots, few seedlings in some plots in the understory. AS completed block 1 and part of block 2 before lunch. CE joined in the identifying for 1.5 h before lunch and 3 hours after lunch. Block 2 completed + 3 plots from block 3 (time: 1 person, 4 hours + 2 people, 4.5 hours = 8.5 hours total). 
 
 **Soil cores for Ashley's belowground project**
 CE collected soil cores from block 2 (time: 1 person, 4 hours).
