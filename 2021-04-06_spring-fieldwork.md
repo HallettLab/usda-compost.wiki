@@ -31,11 +31,22 @@ AS collected soil cores using a bucket auger for the belowground study (usda pos
 
 **Seed collection** AS collected _Cerastium glomeratum_ and _Erodium moschatum_ seeds for Lina's root trait study. (Time: 1 person, 1h)
 
-10 April 20
+10 April 2021
 
 **Native plant restoration study**
 AS worked on the composition data for the native plant study. AS began at plot 4 and consulted with CE to ensure consistent species ID. Based on observations, it appears that NEMA favors wet plots and FEMI favors plots that were herbicided prior to planting. FEMI and NEMA are commonly found while ESCA and BRCA are more rare. We have not found TRCI in any plot. All ESCA are seedlings. NEMA is flowering in many plots, few seedlings in some plots in the understory. AS completed block 1 and part of block 2 before lunch. CE joined in the identifying for 1.5 h before lunch and 3 hours after lunch. Block 2 completed + 3 plots from block 3 (time: 1 person, 4 hours + 2 people, 4.5 hours = 8.5 hours total). 
 
 **Soil cores for Ashley's belowground project**
 CE collected soil cores from block 2 (time: 1 person, 4 hours).
+
+11 April 2021
+
+**Native plant restoration study**
+CE worked on the composition data for the native plant study. CE began at plot 22 and consulted with AS to ensure consistent species ID. We still have not found TRCI in any plot. ESCA are bigger in the uphill plots, especially drought plots. BRCA also seems to favor drought. NEMA in some uphill plots, but biomass is much greater and seedlings are very leggy in the understory. AS joined in the identifying for 1 h before lunch to complete block 3. Block 3 completed. (time: 1 person, 5 hours + 2 people, 1 hours = 6 hours total). 
+
+**Soil cores for Ashley's belowground project**
+AS collected soil cores from block 3. Stake chasers were difficult to find in the tall grass and added significant time to the task (time: 1 person, 5 hours).
+
+**Species scouting for Carmen's project**
+After lunch, we spent the afternoon 'up country' in the Scott and Lewis pastures scouting for plant diversity, potential seed sources, and native populations for Carmen's project. (time: 2 people, 4 hours). 
 
