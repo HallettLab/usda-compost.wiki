@@ -1,7 +1,7 @@
 6 April 2021
 
 **Phenology**
-On 6 April 2021, Ashley Shaw (AS) and Carmen Ebel (CE) took visual estimates of % green and % brown from all 36 plots. We started at blocks 1 and 2 and then moved to blocks 3 and 4. We took 2 photos per plot - 1 close up of the vegetation quadrat and 1 of the whole plot. We noted the image file names on the datasheet (time: 3 hours)
+On 6 April 2021, Ashley Shaw (AS) and Carmen Ebel (CE) took visual estimates of % green and % brown from all 36 plots. We started at blocks 1 and 2 and then moved to blocks 3 and 4. We took 2 photos per plot - 1 close up of the vegetation quadrat and 1 of the whole plot. We noted the image file names on the datasheet. Upon returning to the dorms, we uploaded all photos to the google drive in a new folder named Phenology_20210406 (time: 2 people, 3 hours)
 
 **Composition**
 We began collecting cover data in block 4. Carmen and Ashley worked together on 5 plots to calibrate our % estimates and to learn species. Uphill plots have lots of vetch, Amsinkia, Hordeum murinum, Bromus hordeaceous, Bromus diandrus, and Avena barbata. The first practice quadrat that we did together (plot 34) had been overrun by gophers and was very dry. It was difficult to ID grasses as many were dry and had been munched by gophers. Plot 34 took us > 1 h. We completed plots 32-36 (total time: 3.5 hours)
@@ -45,7 +45,7 @@ CE collected soil cores from block 2 (time: 1 person, 4 hours).
 CE worked on the composition data for the native plant study. CE began at plot 22 and consulted with AS to ensure consistent species ID. We still have not found TRCI in any plot. ESCA are bigger in the uphill plots, especially drought plots. BRCA also seems to favor drought. NEMA in some uphill plots, but competing grass biomass is much greater and NEMA seedlings are very leggy in the understory. AS joined in the identifying for 1 h before lunch to complete block 3. Block 3 completed. (time: 1 person, 5 hours + 2 people, 1 hours = 6 hours total). 
 
 **Soil cores for Ashley's belowground project**
-AS collected soil cores from block 3. Stake chasers were difficult to find in the tall grass and added significant time to the task (time: 1 person, 5 hours).
+AS collected soil cores from block 3. Stake chasers were difficult to find in the tall grass and added significant time to the task. Wet plots, in particular, have lots of biomass and a thick litter layer burying stake chasers (time: 1 person, 5 hours).
 
 **Species scouting for Carmen's project**
 After lunch, we spent the afternoon 'up country' in the Scott and Lewis pastures scouting for plant diversity, potential seed sources, and native populations for Carmen's project. (time: 2 people, 4 hours). 
