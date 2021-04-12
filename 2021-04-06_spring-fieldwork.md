@@ -42,7 +42,7 @@ CE collected soil cores from block 2 (time: 1 person, 4 hours).
 11 April 2021
 
 **Native plant restoration study**
-CE worked on the composition data for the native plant study. CE began at plot 22 and consulted with AS to ensure consistent species ID. We still have not found TRCI in any plot. ESCA are bigger in the uphill plots, especially drought plots. BRCA also seems to favor drought. NEMA in some uphill plots, but biomass is much greater and seedlings are very leggy in the understory. AS joined in the identifying for 1 h before lunch to complete block 3. Block 3 completed. (time: 1 person, 5 hours + 2 people, 1 hours = 6 hours total). 
+CE worked on the composition data for the native plant study. CE began at plot 22 and consulted with AS to ensure consistent species ID. We still have not found TRCI in any plot. ESCA are bigger in the uphill plots, especially drought plots. BRCA also seems to favor drought. NEMA in some uphill plots, but competing grass biomass is much greater and NEMA seedlings are very leggy in the understory. AS joined in the identifying for 1 h before lunch to complete block 3. Block 3 completed. (time: 1 person, 5 hours + 2 people, 1 hours = 6 hours total). 
 
 **Soil cores for Ashley's belowground project**
 AS collected soil cores from block 3. Stake chasers were difficult to find in the tall grass and added significant time to the task (time: 1 person, 5 hours).
