@@ -1,7 +1,7 @@
 6 April 2021
 
 **Phenology**
-On 6 April 2021, Ashley Shaw (AS) and Carmen Ebel (CE) took visual estimates of % green and % brown from all 36 plots. We started at blocks 1 and 2 and then moved to blocks 3 and 4. We took 2 photos per plot - 1 close up of the vegetation quadrat and 1 of the whole plot. We noted the image file names on the datasheet. For plot 14, a close up of the vegatation quadrat was taken, but the wide view whole plot photo was missed. For all other plots, both photos were taken. Upon returning to the dorms, we uploaded all photos to the google drive in a new folder named Phenology_20210406 (time: 2 people, 3 hours)
+On 6 April 2021, Ashley Shaw (AS) and Carmen Ebel (CE) took visual estimates of % green and % brown from all 36 plots. We started at blocks 1 and 2 and then moved to blocks 3 and 4. We took 2 photos per plot - 1 close up of the vegetation quadrat and 1 of the whole plot. We noted the image file names on the datasheet. For plot 14, a close up of the vegatation quadrat was taken, but the wide view whole plot photo was missed (edit: CE took a whole plot photo a few days later on 10 April and noted this on the data sheet). For all other plots, both photos were taken. Upon returning to the dorms, we uploaded all photos to the google drive in a new folder named Phenology_20210406 (time: 2 people, 3 hours)
 
 **Composition**
 We began collecting cover data in block 4. Carmen and Ashley worked together on 5 plots to calibrate our % estimates and to learn species. Uphill plots have lots of vetch, Amsinkia, Hordeum murinum, Bromus hordeaceous, Bromus diandrus, and Avena barbata. The first practice quadrat that we did together (plot 34) had been overrun by gophers and was very dry. It was difficult to ID grasses as many were dry and had been munched by gophers. Plot 34 took us > 1 h. We completed plots 32-36 (total time: 3.5 hours)
@@ -49,4 +49,33 @@ AS collected soil cores from block 3. Stake chasers were difficult to find in th
 
 **Species scouting for Carmen's project**
 After lunch, we spent the afternoon 'up country' in the Scott and Lewis pastures scouting for plant diversity, potential seed sources, and native populations for Carmen's project. (time: 2 people, 4 hours). 
+
+12 April 2021
+
+**Native plant restoration study**
+AS worked on the composition data for the native plant study. AS began at plot 28 and consulted with CE to ensure consistent species ID. We did not find TRCI in any plot. Consistent with block 3, ESCA are bigger in the uphill plots, especially drought plots. BRCA also seems to favor drought. NEMA in fewer block 4 plots. CE joined in the identifying for 1 h before lunch to complete block 4. Block 4 completed. (time: 1 person, 4 hours + 2 people, 1 hours = 5 hours total). 
+
+**Soil cores for Ashley's belowground project**
+CE collected soil cores from block 4. Stake chasers were difficult to find in the tall grass and added significant time to the task. Plot 31 has the two rows of subplots split and belowground plots got trampled while searching for stake chasers. (time: 1 person, 4 hours).
+
+**ANPP**
+CE and AS clipped biomass from 0.25 m2 area in plots 19-36 in blocks 3 and 4. Biomass was generally clipped downhill and slightly to the left (when facing uphill) of the vegetation quadrat, at least 1 m from the plot edge and at least 0.5 m from the vegetation quadrat to avoid edge effects. We plan to clip biomass in May downhill and slightly to the right of the quadrat. We biased clipping to reflect vegetation present in the veg quadrat (i.e. if the vegetation quadrat was mostly grasses and a patch of vicia was downhill from the quad, we'd avoid the vicia and clip slightly offset to get more grasses). For example, in plot 34, vegetation downhill from the vegetation quadrat was beat up by gophers, so we clipped biomass uphill from the vegetation quadrat.  Biomass was clipped level with the soil and laid flat in brown kraft paper. After clipping all biomass from a plot, paper was rolled up and taped. Samples were marked with the date and plot number. (time: 2 people, 3 hours)
+
+13 April 2021
+**ANPP**
+CE clipped biomass from 0.25 m2 area in plots 1-18 in blocks 1 and 2 following the steps described above. (time: 1 person, 3.5 hours)
+
+**Phenology**
+On 13 April 2021, AS took visual estimates of % green and % brown from all 36 plots, using earlier phenology estimates as a guide and adjusting new estimates of % green and % brown based on the first estimates. AS started at blocks 1 and 2 and then moved to blocks 3 and 4. AS took 2 photos per plot - 1 close up of the vegetation quadrat and 1 of the whole plot. AS noted the image file names on the datasheet. For all other plots, both photos were taken. AS uploaded all photos to the google drive in a new folder named Phenology_20210413 (time: 1 people, 3.5 hours)
+
+**Seed collection**
+CE and AS collected AMME (fiddlehead) seeds from the field surrounding the compost project. AMME were just beginning to dry and seeds were appearing on the lowest flowers. Top most flowers were still orange. AMME seeds were collected by carefully cutting the stem with scissors below the lowest flower/seeds. We tried avoiding aphid-infested stems. We wore gloves because of the spines. We collected 2 brown paper grocery bags full of fiddleheads for cleaning (time: 2 people, 2.5 hours)
+
+**Species scouting for Carmen's project**
+After lunch, we spent the afternoon 'up country' in the Koch pastures scouting plant diversity and looking at coexisting species near Loralee's low productivity plots for Carmen's project. (time: 2 people, 3 hours). 
+
+14 April 
+**Seed collection**
+CE and AS collected AMME (fiddlehead) seeds from the field surrounding the compost project, the road leading to the compost project, and the hill to the right of the white SFREC entry gate following the procedure described above. We collected 3 brown paper grocery bags full of fiddleheads for cleaning. Although we tried to avoid aphids, we noted aphids coming out of the bags after collection. So, we stored all brown paper bags in black trash bags for the drive home. (time: 2 people, 4 hours)
+
 
