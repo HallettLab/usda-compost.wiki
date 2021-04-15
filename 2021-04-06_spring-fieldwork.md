@@ -62,6 +62,7 @@ CE collected soil cores from block 4. Stake chasers were difficult to find in th
 CE and AS clipped biomass from 0.25 m2 area in plots 19-36 in blocks 3 and 4. Biomass was generally clipped downhill and slightly to the left (when facing uphill) of the vegetation quadrat, at least 1 m from the plot edge and at least 0.5 m from the vegetation quadrat to avoid edge effects. We plan to clip biomass in May downhill and slightly to the right of the quadrat. We biased clipping to reflect vegetation present in the veg quadrat (i.e. if the vegetation quadrat was mostly grasses and a patch of vicia was downhill from the quad, we'd avoid the vicia and clip slightly offset to get more grasses). For example, in plot 34, vegetation downhill from the vegetation quadrat was beat up by gophers, so we clipped biomass uphill from the vegetation quadrat.  Biomass was clipped level with the soil and laid flat in brown kraft paper. After clipping all biomass from a plot, paper was rolled up and taped. Samples were marked with the date and plot number. (time: 2 people, 3 hours)
 
 13 April 2021
+
 **ANPP**
 CE clipped biomass from 0.25 m2 area in plots 1-18 in blocks 1 and 2 following the steps described above. (time: 1 person, 3.5 hours)
 
@@ -75,6 +76,7 @@ CE and AS collected AMME (fiddlehead) seeds from the field surrounding the compo
 After lunch, we spent the afternoon 'up country' in the Koch pastures scouting plant diversity and looking at coexisting species near Loralee's low productivity plots for Carmen's project. (time: 2 people, 3 hours). 
 
 14 April 
+
 **Seed collection**
 CE and AS collected AMME (fiddlehead) seeds from the field surrounding the compost project, the road leading to the compost project, and the hill to the right of the white SFREC entry gate following the procedure described above. We collected 3 brown paper grocery bags full of fiddleheads for cleaning. Although we tried to avoid aphids, we noted aphids coming out of the bags after collection. So, we stored all brown paper bags in black trash bags for the drive home. (time: 2 people, 4 hours)
 
