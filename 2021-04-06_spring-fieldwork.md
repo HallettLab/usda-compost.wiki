@@ -59,7 +59,10 @@ AS worked on the composition data for the native plant study. AS began at plot 2
 CE collected soil cores from block 4. Stake chasers were difficult to find in the tall grass and added significant time to the task. Plot 31 has the two rows of subplots split and belowground plots got trampled while searching for stake chasers. (time: 1 person, 4 hours).
 
 **ANPP**
-CE and AS clipped biomass from 0.25 m2 area in plots 19-36 in blocks 3 and 4. Biomass was generally clipped downhill and slightly to the left (when facing uphill) of the vegetation quadrat, at least 1 m from the plot edge and at least 0.5 m from the vegetation quadrat to avoid edge effects. We plan to clip biomass in May downhill and slightly to the right of the quadrat. We biased clipping to reflect vegetation present in the veg quadrat (i.e. if the vegetation quadrat was mostly grasses and a patch of vicia was downhill from the quad, we'd avoid the vicia and clip slightly offset to get more grasses). For example, in plot 34, vegetation downhill from the vegetation quadrat was beat up by gophers, so we clipped biomass uphill from the vegetation quadrat.  Biomass was clipped level with the soil and laid flat in brown kraft paper. After clipping all biomass from a plot, paper was rolled up and taped. Samples were marked with the date and plot number. (time: 2 people, 3 hours)
+AS began clipping biomass while CE met with Lauren over zoom. CE joined AS clipping biomass after about 1 hour. Biomass was clipped from 0.25 m2 area in plots 19-36 in blocks 3 and 4. Biomass was generally clipped downhill and slightly to the left (when facing uphill) of the vegetation quadrat, at least 1 m from the plot edge and at least 0.5 m from the vegetation quadrat to avoid edge effects. We plan to clip biomass in May downhill and slightly to the right of the quadrat. We biased clipping to reflect vegetation present in the veg quadrat (i.e. if the vegetation quadrat was mostly grasses and a patch of vicia was downhill from the quad, we'd avoid the vicia and clip slightly offset to get more grasses). For example, in plot 34, vegetation downhill from the vegetation quadrat was beat up by gophers, so we clipped biomass uphill from the vegetation quadrat.  Biomass was clipped level with the soil and laid flat in brown kraft paper. After clipping all biomass from a plot, paper was rolled up and taped. Samples were marked with the date and plot number. (time: 2 people, 3 hours)
+
+**Seed Collection for Lina**
+AS collected Erodium moschatum, Cerastium glomeratum, and Anagallis arvensis seeds for Lina's trait project. (time: 1 person, 1.5 hours)
 
 13 April 2021
 
@@ -74,6 +77,9 @@ CE and AS collected AMME (fiddlehead) seeds from the field surrounding the compo
 
 **Species scouting for Carmen's project**
 After lunch, we spent the afternoon 'up country' in the Koch pastures scouting plant diversity and looking at coexisting species near Loralee's low productivity plots for Carmen's project. (time: 2 people, 3 hours). 
+
+**Seed Collection for Lina**
+AS collected Vulpia bromoides and Anagallis arvensis seeds for Lina's trait project. (time: 1 person, 0.5 hours)
 
 14 April 
 
