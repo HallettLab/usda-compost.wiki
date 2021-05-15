@@ -1,0 +1,1 @@
+On April 15, 2021, we stopped the irrigation treatments due to the hot and dry spring. In total, plots were irrigated 30 times, approximately 2x per week. In wy 2020, plots were irrigated 29 times, and we also halted treatments on April 15 due to dry spring conditions. In wy 2019, plots were irrigated 32 times and treatments stopped April 30, 2019. 
