@@ -10,3 +10,10 @@ AS collected Vicia sativa, Avena barbata, Hypochaeris glabra, Hypochaeris radica
 **14 May 2021**
 
 _ANPP_
+AS clipped ANPP for all Blocks from a 25 cm x 25 cm area. Biomass was clipped at soil level and placed/rolled in kraft paper. Biomass was clipped downhill from the veg quad, avoiding trampled areas and the area previously clipped in April. Samples were stored in the refrigerator (1 person, 8 hours)
+
+_ANPP for below-ground project_
+In block 1, AS clipped ANPP from a 10 x 10 cm area for her belowground project (USDA fellowship) (1 person, 2.5 hours). 
+
+_Seed collection_
+AS collected seeds for the greenhouse trait study. This was done throughout the day as things were spotted. (~1-2 hours).
