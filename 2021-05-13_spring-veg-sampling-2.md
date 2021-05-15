@@ -13,7 +13,14 @@ _ANPP_
 AS clipped ANPP for all Blocks from a 25 cm x 25 cm area. Biomass was clipped at soil level and placed/rolled in kraft paper. Biomass was clipped downhill from the veg quad, avoiding trampled areas and the area previously clipped in April. Samples were stored in the refrigerator (1 person, 8 hours)
 
 _ANPP for below-ground project_
-In block 1, AS clipped ANPP from a 10 x 10 cm area for her belowground project (USDA fellowship) (1 person, 2.5 hours). 
+In block 1, AS clipped ANPP from a 10 x 10 cm area for her belowground project (USDA fellowship). Biomass was placed into brown paper lunch bags. Bags were numbered for plots 1-36 and subplots 1-4 (e.g. Plot 1-1 corresponds to plot 1, subplot 1). Subplot 1 is the control soil, subplot 2 is no nematodes (nematicide applied in fall 2020), subplot 3 is no fungi (fungicide applied in fall 2020) and subplot 4 is both no nematodes and no fungi. Biomass was stored in the refrigerator (1 person, 2.5 hours). 
 
 _Seed collection_
 AS collected seeds for the greenhouse trait study. This was done throughout the day as things were spotted. (~1-2 hours).
+
+_Bag prep_
+AS labeled the rest of the  bags for belowground project tonight. (1 person, 1 hour)
+
+**15 May 2021**
+
+_ANPP for below-ground project_
