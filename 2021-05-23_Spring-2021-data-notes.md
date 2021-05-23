@@ -59,6 +59,6 @@ May 2021 - ongoing
 *Noteworthy:* All data entered, cleaned and compiled. Data user will need to blend May updates with April data (but data for May only recorded if new species found or Apr data needed an update, otherwise April data holds). **Ready for analysis!**
 
 ### Competition
-* CTW entered Spring 2020 phytometer and background harvest counts. Holding on cleaning/compiling full datasets because 1) lab processing data not in yet, and 2) AS or whoever leads ms should decide how best to clean/compile based on the analysis.
+* CTW entered Spring 2020 phytometer and background harvest counts 2021 May 21+22. Holding on cleaning/compiling full datasets because 1) lab processing data not in yet, and 2) AS or whoever leads ms should decide how best to clean/compile based on the analysis.
 
 > Note: Jan 2020 recruitment data still need more accurate estimates of seeds added. CTW used Julie Larson's seed weights, but better to use AS seed addition estimates and incorporate seed viability. When those are ready, CTW can add in Jan 2020 compilation scripts and re-run since she made those/maybe easier for CTW to make sense of her own scripts :].
