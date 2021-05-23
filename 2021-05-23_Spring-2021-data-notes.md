@@ -16,7 +16,7 @@ May 2021 - ongoing
 * QA'd: 
 * Compiled: 2021-05-15
 
-*Noteworthy:* Nothing major. Added sample_event column for convenience (to track sequence of surveys per season). **Dataset is ready for analysis!**
+*Noteworthy:* Nothing major. Added sample_event column for convenience (to track sequence of surveys per season). **All years/complete dataset is ready for analysis!**
 
 
 ### Composition
@@ -35,6 +35,7 @@ May 2021 - ongoing
 > CTW also noticed grass cover in 2020 is super high compared to other years. This could be real if it was layered (check if fall was relatively wet?) and differences are cover is apparent in Family cover prelim plot. Same goes for differences in plot richness across years. See prelim QA figs on Compost Dropbox: Cover/Cover_Figures/Prelim_QAFigures.
 
 3) The final cleaned dataset posted has April and May cleaned data (cleaned at monthly level then added to ongoing master). For analysis, data user will still need to decide how to blend April and May cover per year. 
+4) **All years/complete dataset is ready for analysis!**
 
 
 ### Soil moisture
@@ -56,7 +57,7 @@ May 2021 - ongoing
 * QA'd:
 * Compiled: 2021-05-23
 
-*Noteworthy:* All data entered, cleaned and compiled. Data user will need to blend May updates with April data (but data for May only recorded if new species found or Apr data needed an update, otherwise April data holds). **Ready for analysis!**
+*Noteworthy:* All data entered, cleaned and compiled. Data user will need to blend May updates with April data (but data for May only recorded if new species found or Apr data needed an update, otherwise April data holds). **Complete dataset is ready for analysis!**
 
 ### Competition
 * CTW entered Spring 2020 phytometer and background harvest counts 2021 May 21+22. Holding on cleaning/compiling full datasets because 1) lab processing data not in yet, and 2) AS or whoever leads ms should decide how best to clean/compile based on the analysis.
