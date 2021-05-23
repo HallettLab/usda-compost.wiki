@@ -1,6 +1,6 @@
 *ongoing notes for spring 2020 data processing, prep, clean up*
 
-June 2020 - ?
+June 2020 - July 2020
 
 * Due to COVID-19 restrictions, Spring 2020 field sampling typically done by AS, CTW, and LMH modified and collected by Nikolai Schweitzer and Dustin Flavell (SFREC); samples, physical data sheets, and thumbdrive with field photos mailed to AS
 * Field data and samples (phenology, composition, competition, ANPP) collected by NS and DF April-May 2020.
@@ -47,9 +47,10 @@ Three loggers have bad dates in the 24Apr20 download files...
 > Note: next download file for B3L4 (11Jun20) starts at 2020-04-24 10:00:00 (goes to 2020-06-11 4:00:00).
 
 ### ANPP
-
+*Data entry and cleaning on hold due to COVID. Access restrictions delay processing ANPP.*
 
 ### Competition
+*Data entry and cleaning on hold due to COVID. Access restrictions delay processing samples.*
 
 
 
