@@ -1,0 +1,64 @@
+*ongoing notes for spring 2021 data processing, prep, clean up*
+
+May 2021 - ongoing
+
+* Field data and samples (phenology, composition, native recruitment, ANPP) collected by AS and CE April 2021, by AS only May 2021.
+* Data entry QA'd remotely (scanned datasheets checked against entered data), and data compiled into ongoing cleaned datasets by CTW.
+* As of 5-23-2021, AS awaiting soil moisture data from Dustin (new logger download cable need to arrive to SFREC first, then Dustin will download logger data and send to AS).
+* For general dataset clean + comp status, see [Data cleaning + compilation project board.](https://github.com/HallettLab/usda-compost/projects/3)
+
+> Note: CTW did not QA her data entry yet (as of 2021-05-23), but spot checked and did some logic checks during data compilation. Will go back at some point in the near future and QA her data entry.
+
+
+***
+
+### Phenology
+* QA'd: 
+* Compiled: 2021-05-15
+
+*Noteworthy:* Nothing major. Added sample_event column for convenience (to track sequence of surveys per season). **Dataset is ready for analysis!**
+
+
+### Composition
+* QA'd: 
+* Compiled: 2021-05-22
+
+*Noteworthy:* Things to mention for 2021 specifically and the final all years cleaned dataset..
+1) USDA migrated USDA PLANTS to a new website (which as of 5/23/21 is still hit or miss in functionality..) and C. Boettinger killed hosting old copy of USDA plants DB for pairing with the 'request' package (and *yet* USDA PLANTS still points data users to that workflow on their website). Consequence: CTW's clever script for scraping USDA PLANTS data for ongoing species list no longer works... sigh. 
+
+> Workaround: CTW found an old copy of USDA PLANTS db on U. Illinois website (same version C. Boettinger used--there was discussion in the request repo that pointed to that), downloaded it as .rdata, posted to DropBox, and used it to  update new 2021 species. Added new 2021 species to ongoing species list dataset, so overall methods for adding USDA plants descriptive info to our species is the same. If for any reason anyone ever needs to run the build_spplist.R file again for the Compost project, CTW noted which part of the script to ignore (depended on request/USDA workflow), so be sure to avoid those lines.
+
+2) CTW cleaned up spp ID *within* year but not across year. For example, updated any April unknowns with May ID's noted. Also updated Apr unknown if it Apr was the only time it was listed for a given plot and May data had one-time species in the same family that matched may description. For example, if plot x had "Hairy aster germinants" in Apr and "*Hypochaeris radicata*" in May (and only that hairy aster sp.), then CTW updated Apr to be HYRA as well. However, if plot x had "Hairy aster geminants" in April and multiple hairy aster species listed in May, then left April entry alone. This type of update applied mostly to entries for Asteraceae and Liliaceae, just in years 2019 and 2021 (because 2020 only surveyed once). CTW appended a QA note to plot notes when she updated any April entry.
+
+> CTW highly recommends data user screen congruency in species ID across years at the plot level before analysis. For example, CTW noticed aster species not called consistently (mostly likely things can be lumped into HYRA or HYGL though, but will let data user decide). Lilies also not called consistently on a plot basis (e.g. mixing *Triteleia* and *Dichelostemma* across years in same plot). The lilies are perennial so species most likely should be consistent across years. NS also recorded *Madia* for 2020 and CTW is skeptical any *Madia* are/were out there. Not sure what other aster it might be as *Madia* heads don't look like *Hypochaeris* or anything else we've encountered.. and *Madia* can be annual.. so maybe it was real? Giving the data user a heads up as something to consider, especially if comparing turnover over time.
+
+> CTW also noticed grass cover in 2020 is super high compared to other years. This could be real if it was layered (check if fall was relatively wet?) and differences are cover is apparent in Family cover prelim plot. Same goes for differences in plot richness across years. See prelim QA figs on Compost Dropbox: Cover/Cover_Figures/Prelim_QAFigures.
+
+3) The final cleaned dataset posted has April and May cleaned data (cleaned at monthly level then added to ongoing master). For analysis, data user will still need to decide how to blend April and May cover per year. 
+
+
+### Soil moisture
+* QA'd:
+* Compiled: 
+
+*Noteworthy:* On hold until AS gets 2021 data from DF, then CTW can re-run compilation script. Fingers crossed no funky timestamp issues this year!
+
+### ANPP
+* QA'd:
+* Compiled: 2021-05-14 (through Apr 2021)
+
+
+*Noteworthy:* Nothing so far..
+
+* CTW entered 2020 and Apr 2021 ANPP data May 13, then created script to compile all ANPP entered data. When May 2021 are ready for entry, can  enter then re-run to finalize ANPP dataset.
+
+### Native recruitment
+* QA'd:
+* Compiled: 2021-05-23
+
+*Noteworthy:* All data entered, cleaned and compiled. Data user will need to blend May updates with April data (but data for May only recorded if new species found or Apr data needed an update, otherwise April data holds). **Ready for analysis!**
+
+### Competition
+* CTW entered Spring 2020 phytometer and background harvest counts. Holding on cleaning/compiling full datasets because 1) lab processing data not in yet, and 2) AS or whoever leads ms should decide how best to clean/compile based on the analysis.
+
+> Note: Jan 2020 recruitment data still need more accurate estimates of seeds added. CTW used Julie Larson's seed weights, but better to use AS seed addition estimates and incorporate seed viability. When those are ready, CTW can add in Jan 2020 compilation scripts and re-run since she made those/maybe easier for CTW to make sense of her own scripts :].
