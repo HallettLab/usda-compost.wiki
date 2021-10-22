@@ -43,7 +43,17 @@ May 2021 - ongoing
 * QA'd:
 * Compiled: 
 
-*Noteworthy:* On hold until AS gets 2021 data from DF, then CTW can re-run compilation script. Fingers crossed no funky timestamp issues this year!
+*Noteworthy:* AS received data from NS in Sep 2021 (downloaded on 9-15 and 9-16). Some loggers got out of synch with correct timestamps again since last data compilation in July 2020:
+
+B2L4 (got off synch in yr 2 of study as well): bad water years = 2000, 2048
+
+B2L5: bad water years = 2000
+
+B3L3: bad water years = 2003, 2004, 2009, 2010
+
+B3L4 (got off synch in yr 2 of study as well): bad water years = 2045, 2046
+
+*As of 10/21 no data in for loggers B2L2 or B1L1; AS says Hallett Lab can download in Nov 2021. B2L2 got off synch in 2020 as well, so may be off again.*
 
 ### ANPP
 * QA'd:
