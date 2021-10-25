@@ -43,15 +43,15 @@ May 2021 - ongoing
 * QA'd:
 * Compiled: 
 
-*Noteworthy:* AS received data from NS in Sep 2021 (downloaded on 9-15 and 9-16). Some loggers got out of synch with correct timestamps again since last data compilation in July 2020:
+*Noteworthy:* AS received data from NS in Sep 2021 (downloaded on 9-15 and 9-16). Some loggers got out of synch with correct timestamps again since last data compilation in July 2020; some of those loggers collected different number of data points per port (5 ports per logger; most data loggers downloaded in Sep 2021 collected 5543-5545 data points since last download in 2020):
 
-B2L4 (got off synch in yr 2 of study as well): bad water years = 2000, 2048
+B2L4 (got off synch in yr 2 of study as well): bad water years = 2000, 2048; all ports collected different # data points (range: 5091-5504)
 
-B2L5: bad water years = 2000
+B2L5: bad water years = 2000; 3 ports collected same # data points, other two are each different (range: 4531-4541)
 
-B3L3: bad water years = 2003, 2004, 2009, 2010
+B3L3: bad water years = 2003, 2004, 2009, 2010; all ports collected different # data points (range: 4815-5222)
 
-B3L4 (got off synch in yr 2 of study as well): bad water years = 2045, 2046
+B3L4 (got off synch in yr 2 of study as well): bad water years = 2045, 2046; all ports collect consistent # points (5543)
 
 *As of 10/21 no data in for loggers B2L2 or B1L1; AS says Hallett Lab can download in Nov 2021. B2L2 got off synch in 2020 as well, so may be off again.*
 
