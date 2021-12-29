@@ -41,9 +41,11 @@ May 2021 - ongoing
 
 ### Soil moisture
 * QA'd:
-* Compiled: 
+* Compiled: 2021-10-24
 
 *Noteworthy:* AS received data from NS in Sep 2021 (downloaded on 9-15 and 9-16). Some loggers got out of synch with correct timestamps again since last data compilation in July 2020; some of those loggers collected different number of data points per port (5 ports per logger; most data loggers downloaded in Sep 2021 collected 5543-5545 data points since last download in 2020):
+
+B1L2: got off synch in timestamps on all 5 ports, but collected number of data points expected through Sep 16, 2021. End of file downloaded Sep 15 2021 and start of Sep 16 2021 download file overlap for two timesteps, but recorded the VWC at different hours of the day (e.g. 10am in the Sep 15 file, but 12pm in the Sep 16 file). CTW is fixing this in the script that corrects timestamps.
 
 B2L4 (got off synch in yr 2 of study as well): bad water years = 2000, 2048; all ports collected different # data points (range: 5091-5504)
 
@@ -55,14 +57,17 @@ B3L4 (got off synch in yr 2 of study as well): bad water years = 2045, 2046; all
 
 *As of 10/21 no data in for loggers B2L2 or B1L1; AS says Hallett Lab can download in Nov 2021. B2L2 got off synch in 2020 as well, so may be off again.*
 
+> Note: CTW is making a separate wiki page for her methods on correcting soil moisture data because it's a long headache. Would be easier to read on a different page :]
+
 ### ANPP
-* QA'd:
-* Compiled: 2021-05-14 (through Apr 2021)
+* QA'd: 2021-08-18
+* Compiled: 2021-08-18
 
 
-*Noteworthy:* Nothing so far..
+*Noteworthy:* Two datapoints missed in June 2020 clip, otherwise **dataset complete and ready for analysis!**
 
-* CTW entered 2020 and Apr 2021 ANPP data May 13, then created script to compile all ANPP entered data. When May 2021 are ready for entry, can  enter then re-run to finalize ANPP dataset.
+* CTW entered 2020 and Apr 2021 ANPP data May 13, then created script to compile all ANPP entered data. May 2021 raw datasheets posted in August 2021. CTW entered and re-ran script finalize ANPP dataset. If two missing June 2020 samples ever turn up, can add to entered data and re-run, but for now assuming those clips got skipped accidentally.
+
 
 ### Native recruitment
 * QA'd:
