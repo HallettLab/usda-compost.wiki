@@ -59,6 +59,17 @@ B3L4 (got off synch in yr 2 of study as well): bad water years = 2045, 2046; all
 
 > Note: CTW is making a separate wiki page for her methods on correcting soil moisture data because it's a long headache. Would be easier to read on a different page :]
 
+Another issue: soil moisture profiles within treatment group not matching (especially in 2020.. not sure why?). Cases to note:
+* *B1L3, fulltrt = ND*: ports 1 and 2 don't match. Both are in the seeded subplots (plot 6). Plot 6 is furthest downhill in that nutrient treatment, so could be downhill runoff? Or if shelter wasn't totally effective? But since in the same subplot, strange. If these are buried at different depths, then maybe makes more sense. Other note: all ports in plot 6 are in seeded, nothing in control (altho B1L3_3 stopped recording data after 2019, and what it did get in 2019 isn't good quality). Usually B1L3_2 has greater soil moisture than b1L3_1, but in 2020 when they do different things, _2 is lower than _1 and eventually goes wetter again. Not sure if data faulty or real.
+
+* *Fulltrt = FD*: B2L1 seeded (2) drier than control (1). B1L4_2 (seeded), B3L4_4 and B3L4_5 (both control) and B2L1_2 (seeded) are all similar profiles; B2L1_1 and B3L1_3 (both control) are similar. There are 5 different control lines in block 3 FD. B3L1_3 is different than other 4 lines all three years.. the other four are similar. Could B3L1_3 go to plots 23 or 25 (wet plots)?  .. after further inspection, I think these should be switched: # b3l1_3 (plot 22 port 3, currently FD) and b3l1_4 (plot 23 port 4, currently FW).
+
+* *Fulltrt = CW*: Issue in block 1, sensors in Compost row mixed around (nothing assigned to Compost precip-control plot, looks like ppt-XC loggers labeled to ppt-Drought, and ppt-Drought lines are labeled as ppt-W). After visual inspection of full block, Compost row, and CW treatments, with rain season underlayed, the corrections to make are: B1L1_1 and _2 (currently Compost Drought) should be Compost Control, B1L1_4 and 5 (currently Compost Wet) should be Compost Drought. B2L5_4 and _5 correctly labeled as Compost Wet.
+
+* *Fulltrt = FW*: related to FD issue above. Only fix to make is in block 3, swapping B3L1_3 and B3L1_4. Unsure about whether composition treatments should be swapped for all of these too, but will compare against compost_treatment lines (maybe this is why which one is wetter and drier is inconsistent.. would expect more vegetated site would retain more soil moisture).
+
+In the process of reviewing these treatments, I created code to visual data based on spatial position and looked at all the blocks. The full treatment mix-ups noted here are what the principal issue is in treatment comparison, but visually and just eyeballing it, it did seem like the drought manipulation in block 2 was not as effective as in block 1 and 3 (or at least in year 2019). Lots of wet-ups during growing season in those drought plots, but they were relatively smaller compared to control and watered. 
+
 ### ANPP
 * QA'd: 2021-08-18
 * Compiled: 2021-08-18
