@@ -40,7 +40,7 @@ May 2021 - ongoing
 
 
 ### Soil moisture
-* QA'd:
+* QA'd: 2022-01-27
 * Compiled: 2021-10-24
 
 *Noteworthy:* AS received data from NS in Sep 2021 (downloaded on 9-15 and 9-16). Some loggers got out of synch with correct timestamps again since last data compilation in July 2020; some of those loggers collected different number of data points per port (5 ports per logger; most data loggers downloaded in Sep 2021 collected 5543-5545 data points since last download in 2020):
